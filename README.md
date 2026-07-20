@@ -1,7 +1,6 @@
 # Share as Link — a Claude Code & Codex skill that turns any AI output into a live URL
 
-> **Status: in development.** The skill content is not published yet. This repo reserves the
-> home for it; the canonical bundle lives at [report-skills](https://github.com/dashaworks/report-skills).
+> **Status: in development.** The skill content is not published yet.
 
 Your agent just produced something worth keeping — a conversation, an analysis, an artifact.
 This skill turns it into a **shareable live link in about ten seconds**, as-is.
@@ -12,36 +11,40 @@ No restructuring, no reformatting, no "let me turn this into a report first." Ju
 
 - Take whatever was just produced — chat output, an artifact, a markdown file — and
   publish it **verbatim** to a live URL, with light theming so it reads well.
-- Hand back the link immediately.
+- Hand back the link immediately, with a clean slug you can say out loud.
 - Attach view analytics, so you can ask later whether anyone opened it.
+- Warn you before publishing anything that looks sensitive — published pages are public URLs.
 
-## Share as-is, or make it a real report
+## Deliberately minimal
 
-This is the low-friction entry point. When you want more than a link:
+This skill publishes what you have. It does not restructure, rewrite, or redesign — that
+restraint is the point, and it is what makes it a ten-second operation.
 
-- **Want it designed properly?** → [report-designer](https://github.com/dashaworks/report-skills)
-  restructures and polishes it to a real document.
-- **Want to know when they open it?** → [proposal-tracker](https://github.com/dashaworks/report-skills)
-  adds view tracking framed around a decision.
+When the content deserves more:
 
-`share-as-link` publishes what you have. [report-publisher](https://github.com/dashaworks/report-skills)
-reshapes it into a designed report — use that one when the content deserves the upgrade.
+- **Want it designed properly?** → [report-skills](https://github.com/dashaworks/report-skills)
+  reshapes it into a real document and polishes it to a design bar.
+- **Sending it to a specific person and want to know if they read it?** →
+  the tracked-proposal skill in [report-skills](https://github.com/dashaworks/report-skills).
 
 ## Install
-
-Part of the [report-skills](https://github.com/dashaworks/report-skills) family. Once published:
 
 ```bash
 /plugin marketplace add dashaworks/share-as-link-skill
 ```
 
-Want every report and deck skill instead of just this one?
-Install the bundle: [`dashaworks/report-skills`](https://github.com/dashaworks/report-skills).
-
 ## How it works
 
-Publishes through the **ReportRoom MCP server** — one call, live URL back, analytics attached.
-See [reportroom.io](https://reportroom.io).
+Publishes through the **[ReportRoom](https://reportroom.io) MCP server** — one call, live URL
+back, analytics attached. ReportRoom is a hosted service; the skill provisions a free account
+in-conversation on first use, and published pages carry a small "Published with ReportRoom"
+footer credit.
+
+## Related skills
+
+- [report-skills](https://github.com/dashaworks/report-skills) — the general bundle
+- [data-room-skill](https://github.com/dashaworks/data-room-skill) — fundraising & M&A data rooms
+- [seo-client-report-skill](https://github.com/dashaworks/seo-client-report-skill) — monthly SEO client reporting
 
 ## License
 
