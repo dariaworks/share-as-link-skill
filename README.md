@@ -7,7 +7,7 @@ This skill turns it into a **shareable live link in about ten seconds**, as-is.
 
 No restructuring, no reformatting, no "let me turn this into a report first." Just a URL.
 
-## What it will do
+## What it does
 
 - Take whatever was just produced — chat output, an artifact, a markdown file — and
   publish it **verbatim** to a live URL, with light theming so it reads well.
