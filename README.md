@@ -1,6 +1,6 @@
 # Share as Link — a Claude Code & Codex skill that turns any AI output into a live URL
 
-> **Status: in development.** The skill content is not published yet.
+> **Status: unreleased.** The skill is written and this repo is private until launch; it has not yet been exercised end-to-end against a live account.
 
 Your agent just produced something worth keeping — a conversation, an analysis, an artifact.
 This skill turns it into a **shareable live link in about ten seconds**, as-is.

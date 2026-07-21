@@ -12,7 +12,7 @@
       "name": "share-as-link-skill",
       "source": "./",
       "description": "Claude Code & Codex skill that turns any AI output — chat, artifact or markdown — into a live shareable URL with view analytics, via the ReportRoom MCP.",
-      "version": "0.0.1",
+      "version": "0.1.0",
       "author": {
         "name": "Dasha Bulaeva",
         "url": "https://github.com/dashaworks"
