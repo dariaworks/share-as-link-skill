@@ -1,6 +1,6 @@
 {
   "name": "share-as-link-skill",
-  "description": "Claude Code & Codex skill that turns any AI output — chat, artifact or markdown — into a live shareable URL with view analytics, via the ReportRoom MCP.",
+  "description": "Claude Code & Codex skill that turns any AI output — chat, artifact or markdown — into a live shareable URL with document tracking (aggregate view analytics), via the ReportRoom MCP.",
   "version": "0.1.0",
   "author": {
     "name": "Dasha Bulaeva",
@@ -8,5 +8,5 @@
   },
   "license": "MIT",
   "homepage": "https://github.com/dashaworks/share-as-link-skill",
-  "keywords": ["share-link","publishing","ai-output","claude-artifact","chatgpt-share","document-sharing","analytics","claude-skills","codex-skills","mcp"]
+  "keywords": ["share-link","publishing","ai-output","claude-artifact","chatgpt-share","document-sharing","document-tracking","docsend-alternative","link-analytics","claude-skills","codex-skills","mcp","reportroom"]
 }
