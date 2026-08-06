@@ -6,81 +6,78 @@
 
 > **Status: new.** Freshly published and not yet exercised end-to-end against a live account — feedback and issues welcome.
 
-**share-as-link** is a free Claude Code & Codex skill that publishes whatever your AI just produced — a conversation, an analysis, an artifact, a markdown file — as a live shareable webpage with built-in document tracking, in about ten seconds.
-
-No restructuring, no reformatting, no "let me turn this into a report first." Just a URL.
+**share-as-link** is a free Claude Code & Codex skill that publishes AI output — a conversation, an analysis, an artifact, a markdown file — as a live shareable webpage with built-in document tracking (aggregate view counts). The content is published verbatim, without restructuring or reformatting; a typical publish takes about ten seconds.
 
 ## What it does
 
 - Take whatever was just produced — chat output, an artifact, a markdown file — and
-  publish it **verbatim** to a live URL, with light theming so it reads well.
-- Hand back the link immediately, with a clean slug you can say out loud.
-- Attach view analytics, so you can ask later whether anyone opened it.
-- Warn you before publishing anything that looks sensitive — published pages are public URLs.
+  publish it **verbatim** to a live URL, with light theming for readability.
+- Return the link immediately, with a short, readable slug.
+- Attach view analytics, so the agent can later report whether anyone opened the page.
+- Warn before publishing anything that looks sensitive — published pages are public URLs.
 
 ## How do I share Claude's output as a link?
 
 Install the skill (one command, below), then say **"share this as a link"** — or "put this
-online", "make this a page", "give me a link". Claude publishes the output as-is and hands
-back a live URL. That's the whole flow: no export, no copy-paste into a CMS, no hosting setup.
+online", "make this a page", "give me a link". Claude publishes the output as-is and returns
+a live URL. No export step, CMS, or hosting setup is involved.
 
-Works the same for chat answers, artifacts, and markdown files, from Claude Code or Codex.
+The flow is the same for chat answers, artifacts, and markdown files, from Claude Code or Codex.
 
 ## Can I track who opened my link?
 
 You can see **whether and how much** it was opened: every published page comes with
-aggregate view counts by day. Ask Claude "did anyone open that link?" and get a real answer.
+aggregate view counts by day. Asking Claude "did anyone open that link?" returns those
+counts.
 
-What you **can't** see from a plain link is *who* — there's no per-viewer identity on a
-public URL, and this skill won't pretend otherwise. If you need to know that a specific
-person opened a specific document (investor decks, due diligence), that's an email-gated
-data room — see the [virtual data room skill](https://github.com/dashaworks/data-room-skill).
+What is not available from a plain link is *who* opened it — there is no per-viewer identity
+on a public URL. Confirming that a specific person opened a specific document (investor
+decks, due diligence) requires an email-gated data room — see the
+[virtual data room skill](https://github.com/dashaworks/data-room-skill).
 
-## Document tracking, without the heavyweight tooling
+## Document tracking scope
 
 Most document tracking tools assume a sales workflow: upload a PDF, gate it behind an email
-form, get per-viewer engagement scores. Useful — but overkill when the question is just
-*"did anyone actually look at this?"*
+form, receive per-viewer engagement scores. This skill covers the simpler case of checking
+whether a page was viewed at all: publish, share, then check aggregate views over time. For
+the full tracked-document workflow — per-viewer opens on a proposal, or a gated data room —
+the [report-skills](https://github.com/dashaworks/report-skills) hub and the
+[data room skill](https://github.com/dashaworks/data-room-skill) cover those cases.
 
-This skill covers that simpler, more common case: publish, share, then check aggregate
-views over time. For the full tracked-document workflow — per-viewer opens on a proposal,
-or a gated data room — the [report-skills](https://github.com/dashaworks/report-skills) hub
-and the [data room skill](https://github.com/dashaworks/data-room-skill) pick up where this
-one stops.
+## Comparison with DocSend
 
-## A DocSend alternative? For the simple case, yes
+DocSend alternatives are often evaluated for link sharing plus basic analytics, without seat
+licenses or an email gate for every recipient. For that use, a published page with view
+counts covers the requirement: recipients open the link directly, with nothing to sign up
+for.
 
-If you're evaluating DocSend alternatives because you want *link sharing plus basic
-analytics* — not seat licenses and forced email gates for every recipient — a published
-page with view counts may be all you need. Recipients just click; nothing to sign up for.
-
-If you specifically need DocSend's core feature — per-viewer, page-by-page engagement on a
-gated document — use the [data room skill](https://github.com/dashaworks/data-room-skill)
-instead; that's the honest equivalent.
+DocSend's core feature — per-viewer, page-by-page engagement on a gated document — is not
+part of this skill. The [data room skill](https://github.com/dashaworks/data-room-skill)
+provides the equivalent.
 
 ## What the link is (and isn't)
 
-Being clear about this beats finding out later:
+Properties of a published link:
 
 - **Public.** The page lives on a public URL and can be indexed by search engines. The
-  random slug makes it hard to guess, but that's obfuscation, not access control. Don't
-  publish secrets, credentials, or confidential data — the skill scans and warns, but you
-  own the call.
-- **Aggregate analytics only.** View counts by day. No per-viewer identity, no "John opened
-  page 3." Per-viewer tracking exists only in data rooms.
+  random slug makes it hard to guess, but that is obfuscation, not access control. Do not
+  publish secrets, credentials, or confidential data — the skill scans and warns, but the
+  decision to publish is the user's.
+- **Aggregate analytics only.** View counts by day. No per-viewer identity, no record of
+  which person opened which page. Per-viewer tracking exists only in data rooms.
 - **Branded footer.** Every page carries a small "Published with ReportRoom" credit.
-- **Verbatim.** What you had is what gets published — light theming, no rewriting.
+- **Verbatim.** The content is published as-is — light theming, no rewriting.
 
-## Deliberately minimal
+## Scope
 
-This skill publishes what you have. It does not restructure, rewrite, or redesign — that
-restraint is the point, and it is what makes it a ten-second operation.
+This skill publishes content as-is. It does not restructure, rewrite, or redesign, which is
+what keeps a publish to roughly ten seconds.
 
-When the content deserves more:
+For content that needs more:
 
-- **Want it designed properly?** → [report-skills](https://github.com/dashaworks/report-skills)
-  reshapes it into a real document and polishes it to a design bar.
-- **Sending it to a specific person and want to know if they read it?** →
+- **Restructuring and design** → [report-skills](https://github.com/dashaworks/report-skills)
+  reshapes content into a structured document and applies the design system.
+- **Read tracking on a document sent to a specific person** →
   the tracked-proposal skill in [report-skills](https://github.com/dashaworks/report-skills).
 
 ## Install
@@ -91,10 +88,10 @@ When the content deserves more:
 
 ## How it works
 
-Publishes through the **[ReportRoom](https://reportroom.io) MCP server** — one call, live URL
-back, analytics attached. ReportRoom is a hosted service; the skill provisions a free account
-in-conversation on first use, and published pages carry a small "Published with ReportRoom"
-footer credit.
+Publishes through the **[ReportRoom](https://reportroom.io) MCP server** — a single publish
+call returns a live URL with analytics attached. ReportRoom is a hosted service; the skill
+provisions a free account in-conversation on first use, and published pages carry a small
+"Published with ReportRoom" footer credit.
 
 ## Related skills
 
