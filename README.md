@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/social-preview.png" alt="Share as Link — a Claude Code and Codex skill that turns any AI output into a live, tracked shareable URL with document tracking, via the ReportRoom MCP" width="900" />
+</p>
+
 # Share as Link — a Claude Code & Codex skill that turns any AI output into a live URL
 
 > **Status: new.** Freshly published and not yet exercised end-to-end against a live account — feedback and issues welcome.
