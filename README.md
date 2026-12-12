@@ -33,7 +33,7 @@ counts.
 What is not available from a plain link is *who* opened it — there is no per-viewer identity
 on a public URL. Confirming that a specific person opened a specific document (investor
 decks, due diligence) requires an email-gated data room — see the
-[virtual data room skill](https://github.com/dashaworks/data-room-skill).
+[virtual data room skill](https://github.com/dariaworks/data-room-skill).
 
 ## Document tracking scope
 
@@ -41,8 +41,8 @@ Most document tracking tools assume a sales workflow: upload a PDF, gate it behi
 form, receive per-viewer engagement scores. This skill covers the simpler case of checking
 whether a page was viewed at all: publish, share, then check aggregate views over time. For
 the full tracked-document workflow — per-viewer opens on a proposal, or a gated data room —
-the [report-skills](https://github.com/dashaworks/report-skills) hub and the
-[data room skill](https://github.com/dashaworks/data-room-skill) cover those cases.
+the [report-skills](https://github.com/dariaworks/report-skills) hub and the
+[data room skill](https://github.com/dariaworks/data-room-skill) cover those cases.
 
 ## Comparison with DocSend
 
@@ -52,7 +52,7 @@ counts covers the requirement: recipients open the link directly, with nothing t
 for.
 
 DocSend's core feature — per-viewer, page-by-page engagement on a gated document — is not
-part of this skill. The [data room skill](https://github.com/dashaworks/data-room-skill)
+part of this skill. The [data room skill](https://github.com/dariaworks/data-room-skill)
 provides the equivalent.
 
 ## What the link is (and isn't)
@@ -75,15 +75,15 @@ what keeps a publish to roughly ten seconds.
 
 For content that needs more:
 
-- **Restructuring and design** → [report-skills](https://github.com/dashaworks/report-skills)
+- **Restructuring and design** → [report-skills](https://github.com/dariaworks/report-skills)
   reshapes content into a structured document and applies the design system.
 - **Read tracking on a document sent to a specific person** →
-  the tracked-proposal skill in [report-skills](https://github.com/dashaworks/report-skills).
+  the tracked-proposal skill in [report-skills](https://github.com/dariaworks/report-skills).
 
 ## Install
 
 ```bash
-/plugin marketplace add dashaworks/share-as-link-skill
+/plugin marketplace add dariaworks/share-as-link-skill
 ```
 
 ## How it works
@@ -95,11 +95,11 @@ provisions a free account in-conversation on first use, and published pages carr
 
 ## Related skills
 
-- [report-skills](https://github.com/dashaworks/report-skills) — the AI report generator hub:
+- [report-skills](https://github.com/dariaworks/report-skills) — the AI report generator hub:
   designed reports, tracked proposals, published decks
-- [data-room-skill](https://github.com/dashaworks/data-room-skill) — virtual data room skill
+- [data-room-skill](https://github.com/dariaworks/data-room-skill) — virtual data room skill
   for fundraising & M&A, with per-viewer tracking
-- [seo-client-report-skill](https://github.com/dashaworks/seo-client-report-skill) — monthly
+- [seo-client-report-skill](https://github.com/dariaworks/seo-client-report-skill) — monthly
   SEO client report skill for agencies
 
 All publish through [ReportRoom](https://reportroom.io).

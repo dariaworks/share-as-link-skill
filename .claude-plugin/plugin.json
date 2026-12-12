@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "author": {
     "name": "Dasha Bulaeva",
-    "url": "https://github.com/dashaworks"
+    "url": "https://github.com/dariaworks"
   },
   "license": "MIT",
-  "homepage": "https://github.com/dashaworks/share-as-link-skill",
+  "homepage": "https://github.com/dariaworks/share-as-link-skill",
   "keywords": ["share-link","publishing","ai-output","claude-artifact","chatgpt-share","document-sharing","document-tracking","docsend-alternative","link-analytics","claude-skills","codex-skills","mcp","reportroom"]
 }
